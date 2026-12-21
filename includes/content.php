@@ -24,7 +24,7 @@ const MODULES = [
             'Confirma, edita, reprograma, cancela o cambia la cita a otro médico',
             'Agendas de varios médicos lado a lado para el administrador',
             'Dashboard con las citas del día en listado o en calendario',
-            'Sincronización de tus citas con Google Calendar',
+            'Sincronización de tus citas con Google Calendar, a partir del plan Classic',
         ],
         'image'   => ['src' => 'images/mockups/agenda-week.svg', 'width' => 760, 'height' => 560, 'alt' => 'Vista semanal de la agenda de CISMed'],
     ],
@@ -51,15 +51,16 @@ const MODULES = [
         'anchor'  => 'notifications',
         'icon'    => 'bell-ring',
         'title'   => 'Notificaciones',
-        'summary' => 'Recordatorios de cita por correo electrónico y WhatsApp, además de avisos internos',
+        'summary' => 'Notificaciones de cita por correo electrónico y WhatsApp, recordatorios y avisos internos',
         'heading' => 'Recordatorios que llegan solos',
         'intro'   => 'Mantén informados a tus pacientes y a tu equipo sin tener que llamar ni escribir uno por uno',
         'points'  => [
-            'Recordatorios de cita para tus pacientes',
-            'Envío por correo electrónico',
+            'Notificaciones de cita por correo electrónico, en todos los planes',
             'Envío por WhatsApp',
+            'Recordatorios antes de la cita',
+            'Tus pacientes pueden reagendar su cita desde el enlace de la notificación',
             'Notificaciones internas para el equipo del consultorio',
-            'El envío por WhatsApp está disponible según el plan contratado',
+            'WhatsApp, recordatorios y reagendado por el paciente, a partir del plan Classic',
         ],
         'tags'    => ['Correo electrónico', 'WhatsApp', 'Avisos internos'],
     ],
@@ -138,7 +139,7 @@ const MODULES = [
             'Control de medicamentos e insumos del consultorio',
             'Control de existencias',
             'Control de caducidades',
-            'Disponible a partir del plan Premium',
+            'Disponible a partir del plan Classic',
         ],
         'tags'    => ['Medicamentos', 'Insumos', 'Existencias', 'Caducidades'],
         // Kept off the home grid, which shows the modules four per row
@@ -158,6 +159,7 @@ const MODULES = [
             'Timbrado de facturas',
             'Descarga de facturas',
             'Facturación de consultas',
+            'Disponible a partir del plan Master',
         ],
         'tags'    => ['CFDI', 'Catálogos del SAT', 'Timbrado'],
     ],
@@ -289,32 +291,38 @@ const UPCOMING_SPECIALTIES = [
     ['icon' => 'bone',        'prefix' => 'Ortop',  'suffix' => 'edia',  'title' => 'Ortopedia'],
 ];
 
-/** Features listed in every plan card, in the same order as in the application */
+/**
+ * Features listed in every plan card, ordered so that each plan covers the first ones: the features
+ * every plan has, then the ones from Classic up, then the ones from Master up
+ */
 const PLAN_FEATURES = [
     'Agenda médica',
-    'Integración con Google Calendar',
     'Perfil y citas en línea en MediRed',
     'Consulta externa y hojas de consulta especializadas',
     'Receta electrónica',
     'Almacenamiento ilimitado en la nube',
     'Estadísticas y reportes',
-    'Notificaciones y recordatorios vía correo electrónico',
-    'Notificaciones y recordatorios vía WhatsApp',
-    'Facturación electrónica',
+    'Notificaciones de citas vía correo electrónico',
+    'Notificaciones vía WhatsApp',
+    'Recordatorios de citas',
+    'Reagendar citas por el paciente',
+    'Integración con Google Calendar',
     'Inventario',
+    'Facturación electrónica',
 ];
 
 /**
  * Licence plans. 'included' holds the number of features from PLAN_FEATURES that the plan covers;
- * the rest are shown as not included
+ * the rest are shown as not included. The first plan is the entry plan, shown apart on the plans page
  */
 const PLANS = [
-    ['name' => 'Classic',  'price' => 400,  'doctors' => 1,  'assistants' => '1',         'included' => 8],
-    ['name' => 'Master',   'price' => 1000, 'doctors' => 2,  'assistants' => '2',         'included' => 9],
-    ['name' => 'Premium',  'price' => 2100, 'doctors' => 3,  'assistants' => 'Ilimitado', 'included' => 11],
-    ['name' => 'Gold',     'price' => 3500, 'doctors' => 5,  'assistants' => 'Ilimitado', 'included' => 11],
-    ['name' => 'Platinum', 'price' => 4900, 'doctors' => 7,  'assistants' => 'Ilimitado', 'included' => 11],
-    ['name' => 'Black',    'price' => 7000, 'doctors' => 10, 'assistants' => 'Ilimitado', 'included' => 11],
+    ['name' => 'Basic',    'price' => 300,  'doctors' => 1,  'assistants' => 'No incluye', 'included' => 7],
+    ['name' => 'Classic',  'price' => 400,  'doctors' => 1,  'assistants' => '1',          'included' => 12],
+    ['name' => 'Master',   'price' => 1000, 'doctors' => 2,  'assistants' => '2',          'included' => 13],
+    ['name' => 'Premium',  'price' => 2100, 'doctors' => 3,  'assistants' => 'Ilimitado',  'included' => 13],
+    ['name' => 'Gold',     'price' => 3500, 'doctors' => 5,  'assistants' => 'Ilimitado',  'included' => 13],
+    ['name' => 'Platinum', 'price' => 4900, 'doctors' => 7,  'assistants' => 'Ilimitado',  'included' => 13],
+    ['name' => 'Black',    'price' => 7000, 'doctors' => 10, 'assistants' => 'Ilimitado',  'included' => 13],
 ];
 
 /** Billing cycles available for every plan */
@@ -350,8 +358,8 @@ const FAQ_GROUPS = [
         'items' => [
             ['q' => '¿Puedo configurar mi horario de consulta?', 'a' => 'Sí. Defines tu horario por especialidad, fijo o distinto para cada día, con la duración de las citas, un límite de pacientes por día, cupos extra y tus días no laborables'],
             ['q' => '¿Cómo se ve la agenda?', 'a' => 'Cada usuario elige entre la vista clásica y la vista de calendario por día o por semana. En el calendario puedes agendar con un clic en un espacio libre, y tus citas se sincronizan con Google Calendar'],
-            ['q' => '¿CISMed se integra con Google Calendar?', 'a' => 'Sí. Tus citas de CISMed se sincronizan con Google Calendar, así que las puedes consultar desde el calendario que ya usas en tu teléfono o computadora'],
-            ['q' => '¿Se envían recordatorios de cita a los pacientes?', 'a' => 'Sí. CISMed envía recordatorios de cita por correo electrónico y WhatsApp, además de notificaciones internas para el equipo. El envío por WhatsApp está disponible según el plan contratado'],
+            ['q' => '¿CISMed se integra con Google Calendar?', 'a' => 'Sí, a partir del plan Classic. Tus citas de CISMed se sincronizan con Google Calendar, así que las puedes consultar desde el calendario que ya usas en tu teléfono o computadora'],
+            ['q' => '¿Se envían recordatorios de cita a los pacientes?', 'a' => 'Sí. CISMed envía recordatorios de cita por correo electrónico y WhatsApp, además de notificaciones internas para el equipo. Los recordatorios y el envío por WhatsApp están incluidos a partir del plan Classic; en el plan Basic, tus pacientes reciben por correo el aviso de su cita cuando se crea, sin recordatorios'],
             ['q' => '¿Funciona para clínicas con varios médicos?', 'a' => 'Sí. La clínica tiene una cuenta maestra, el administrador puede ver las agendas de varios médicos lado a lado y una cita se puede reprogramar con otro médico'],
             ['q' => '¿Cómo se registran los pacientes?', 'a' => 'El registro ofrece sugerencias y autocompletado, y la CURP del paciente se valida mediante un servicio externo'],
         ],
