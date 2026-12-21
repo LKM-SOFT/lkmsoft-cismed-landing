@@ -64,9 +64,12 @@ existing code contradicts it, say so before acting instead of silently following
 - Consultation sheets on the site: general medicine, gynecology (prenatal control, climacteric),
   pediatrics, stomatology (odontogram), ophthalmology, nutrition and cardiology. Upcoming cards:
   Nefrología, Ortopedia (the home grid shows only the one that completes its last row).
-- Plans: Classic $400, Master $1,000, Premium $2,100, Gold $3,500, Platinum $4,900, Black $7,000
-  (MXN per month, VAT included), billed monthly, quarterly, half-yearly or yearly. Inventory from
-  Premium up; WhatsApp notifications from Master up; SMS was removed from the product (2026-10-09).
+- Plans: Basic $300, Classic $400, Master $1,000, Premium $2,100, Gold $3,500, Platinum $4,900,
+  Black $7,000 (MXN per month, VAT included), billed monthly, quarterly, half-yearly or yearly (Basic
+  with no discount). Basic has no staff and none of the items below; WhatsApp, reminders, rescheduling
+  by the patient, Google Calendar and inventory from Classic up; invoicing from Master up (2026-12-21,
+  `docs/specs/plans.md`). No free trial or demo is offered (CISMed's DEMO is given only by ROOT). SMS
+  was removed from the product (2026-10-09).
 - WhatsApp: 56 5407 3364 (`5215654073364`), message «Hola CISMED 👋 ¡Me gustaría recibir informes!».
 - MediRed is presented since pull request #7: a features module, a home section, a row included in
   every plan, a FAQ group and a footer link, with `medired_link_attributes()` and the

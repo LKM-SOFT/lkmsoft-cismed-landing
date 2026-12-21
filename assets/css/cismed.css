@@ -1437,8 +1437,14 @@ footer .footer-link-button:hover {
   color: rgba(var(--main-text-color), 1);
 }
 
+/* One row of seven on desktop; below it the entry plan spans the first row, so the other six close full rows */
+@media (min-width: 1200px) {
+  .plans-strip { grid-template-columns: repeat(7, 1fr); gap: 14px; }
+}
+
 @media (max-width: 1199px) {
   .plans-strip { grid-template-columns: repeat(3, 1fr); }
+  .plans-strip li:first-child { grid-column: 1 / -1; }
 }
 
 @media (max-width: 575px) {
@@ -1592,6 +1598,43 @@ footer .footer-link-button:hover {
 
 .plan-card .btn-main span {
   width: 100%;
+}
+
+/* Entry plan: one wide card above the grid of six, its features in two columns */
+.plan-card-entry {
+  height: auto;
+  margin-bottom: 24px;
+}
+
+.plan-card-entry .plan-features {
+  margin-bottom: 0;
+}
+
+.plan-card-entry-summary .btn-main {
+  margin-bottom: 24px;
+}
+
+@media (min-width: 992px) {
+  .plan-card-entry {
+    display: grid;
+    grid-template-columns: minmax(280px, 1fr) 2fr;
+    gap: clamp(28px, 3vw, 48px);
+    align-items: center;
+  }
+
+  .plan-card-entry-summary .btn-main {
+    margin-bottom: 0;
+  }
+
+  .plan-card-entry .plan-features {
+    columns: 2;
+    column-gap: 32px;
+  }
+
+  .plan-card-entry .plan-features li {
+    break-inside: avoid;
+    margin: 0 0 12px;
+  }
 }
 
 .plans-custom {

@@ -241,7 +241,7 @@ require __DIR__ . '/includes/header.php';
                     <p data-aos="fade-up" data-aos-duration="1000">
                         Tenemos <?= count(PLANS) ?> planes, desde $<?= number_format(PLANS[0]['price']) ?> MXN al mes con IVA incluido, para consultorios de
                         <?= e((string) PLANS[0]['doctors']) ?> hasta <?= e((string) PLANS[count(PLANS) - 1]['doctors']) ?> médicos.
-                        Todos incluyen MediRed, el directorio médico online. Puedes pagarlos en modalidad mensual, trimestral, semestral o anual, con distintos descuentos según la que elijas
+                        Todos incluyen MediRed, el directorio médico online. Puedes pagarlos en modalidad mensual, trimestral, semestral o anual, con descuento a partir del plan Classic
                     </p>
                 </div>
 
