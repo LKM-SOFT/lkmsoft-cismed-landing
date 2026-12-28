@@ -5,7 +5,7 @@
 
 ## Decisions
 
-- The only responsible party is CISMed (LKM Soft).
+- The only responsible party is CISMed (Rubik).
 - The data collected are those of the contact form (`contact-form.md`).
 - The professional license is used only to validate it with the SEP.
 - There are no secondary purposes and no transfers.

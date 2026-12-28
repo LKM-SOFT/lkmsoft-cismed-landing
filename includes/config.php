@@ -5,7 +5,7 @@
 
 const SITE_NAME = 'CISMed';
 const SITE_TAGLINE = 'Expediente clínico electrónico en la nube';
-const COMPANY_NAME = 'LKM Soft';
+const COMPANY_NAME = 'Rubik';
 const SITE_LOCALE = 'es_MX';
 const CONTACT_EMAIL = 'info@cismed.mx';
 
@@ -21,7 +21,7 @@ const SITE_URL = 'https://cismed.mx';
 const GA_MEASUREMENT_ID = 'G-YZ7V24DNB5';
 const ANALYTICS_HOSTS = ['cismed.mx', 'www.cismed.mx'];
 
-// MediRed, LKM Soft's online medical directory. Included in every CISMed plan; the landing only links to it
+// MediRed, Rubik's online medical directory. Included in every CISMed plan; the landing only links to it
 const MEDIRED_URL = 'https://medired.mx';
 
 // CIS application (sign-up lives there, not in the landing)
