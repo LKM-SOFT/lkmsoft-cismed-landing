@@ -39,7 +39,7 @@ existing code contradicts it, say so before acting instead of silently following
 | | |
 |---|---|
 | Product | **CISMed** — expediente clínico electrónico en la nube |
-| Company | LKM Soft (also the maker of MediRed) |
+| Company | Rubik (also the maker of MediRed) |
 | Domain | `https://cismed.mx` (canonical, without `www`) |
 | Repository | `LKM-SOFT/lkmsoft-cismed-landing` (this folder: `D:\WORK\TOOLS\wamp64\www\cismed`) |
 | Application | `https://app.cismed.mx` (sign-up at `/registration/doctor`); QA at `https://sandbox.cismed.mx` |

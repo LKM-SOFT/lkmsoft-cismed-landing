@@ -5,7 +5,7 @@
 
 ## 1. What and why
 
-MediRed (`https://medired.mx`) is LKM Soft's online medical directory. Every CISMed plan includes it:
+MediRed (`https://medired.mx`) is Rubik's online medical directory. Every CISMed plan includes it:
 a doctor's public profile, online appointments that reach their CISMed agenda, reviews from verified
 patients and Google's rating of their practice. The landing presents it as part of CISMed.
 

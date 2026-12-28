@@ -19,14 +19,14 @@ repository owner, recorded in the [amendment log](#amendment-log), never a side 
 ## 1. Objective
 
 The CISMed landing (`https://cismed.mx`) is the public, marketing site of **CISMed**, the cloud
-electronic health record and practice-management system of **LKM Soft**, for doctors and clinics in
+electronic health record and practice-management system of **Rubik**, for doctors and clinics in
 Mexico. It presents the product and turns visitors into leads or sign-ups:
 
 - it describes what CISMed does (modules, consultation sheets by specialty, plans and prices);
 - it collects requests for information through the contact form and WhatsApp;
 - it sends doctors who want an account to the CISMed application (`https://app.cismed.mx`), where
   sign-up lives: the landing has no accounts, no logins and no database;
-- it presents **MediRed** (`https://medired.mx`), LKM Soft's online medical directory, which every
+- it presents **MediRed** (`https://medired.mx`), Rubik's online medical directory, which every
   CISMed plan includes, and only links to it (6.1).
 
 The visitors are doctors, clinics, nurses and assistants. The UI is in Spanish (Mexico); the
@@ -209,7 +209,7 @@ says exactly what was run:
 
 ### 6.4 Personal data (LFPDPPP)
 
-- The privacy notice (`privacy-notice.php`, dated 01/09/2026) names CISMed (LKM Soft) as the only
+- The privacy notice (`privacy-notice.php`, dated 01/09/2026) names CISMed (Rubik) as the only
   responsible party, uses the professional license only to validate it with the SEP, and declares no
   secondary purposes and no transfers. Any change to it is the owner's decision.
 - **Personal data never goes into a URL, a query string, a log or an analytics event.**

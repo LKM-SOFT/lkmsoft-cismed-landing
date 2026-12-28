@@ -32,7 +32,7 @@ const MODULES = [
         'anchor'  => 'medired',
         'icon'    => 'map-pin',
         'title'   => 'MediRed',
-        'summary' => 'Tus pacientes te encuentran y agendan en línea en el directorio médico de LKM Soft',
+        'summary' => 'Tus pacientes te encuentran y agendan en línea en el directorio médico de Rubik',
         'heading' => 'Tus pacientes te encuentran en MediRed',
         'intro'   => 'Todos los planes de CISMed incluyen MediRed, el directorio médico online: los pacientes ven tu perfil y tus horarios libres, y agendan en línea. La cita llega directo a tu agenda',
         'points'  => [
@@ -348,7 +348,7 @@ const FAQ_GROUPS = [
             ['q' => '¿Necesito instalar algo para usar CISMed?', 'a' => 'No. CISMed funciona en la nube, así que entras desde tu navegador sin instalar ni mantener servidores', 'featured' => true],
             ['q' => '¿Para quién es CISMed?', 'a' => 'Para médicos que ejercen de forma independiente, clínicas con varios médicos, enfermeras y asistentes que trabajan para uno o varios médicos, y administradores de la clínica'],
             ['q' => '¿Mi asistente o enfermera puede usar el sistema?', 'a' => 'Sí. Las enfermeras y asistentes pueden trabajar para uno o varios médicos, con los permisos que se les asignen', 'featured' => true],
-            ['q' => '¿Quién desarrolla CISMed?', 'a' => 'CISMed es un producto de LKM Soft'],
+            ['q' => '¿Quién desarrolla CISMed?', 'a' => 'CISMed es un producto de Rubik'],
         ],
     ],
     [
@@ -397,7 +397,7 @@ const FAQ_GROUPS = [
         'icon'  => 'map-pin',
         'title' => 'MediRed',
         'items' => [
-            ['q' => '¿Qué es MediRed?', 'a' => 'Es el directorio médico online de LKM Soft, la empresa que desarrolla CISMed. Los pacientes buscan médico por especialidad, ubicación, nombre, aseguradora o padecimiento, ven su perfil y agendan una cita en línea en medired.mx'],
+            ['q' => '¿Qué es MediRed?', 'a' => 'Es el directorio médico online de Rubik, la empresa que desarrolla CISMed. Los pacientes buscan médico por especialidad, ubicación, nombre, aseguradora o padecimiento, ven su perfil y agendan una cita en línea en medired.mx'],
             ['q' => '¿Cómo aparezco en MediRed?', 'a' => 'Todos los planes de CISMed lo incluyen. En CISMed, en la página «MediRed» del menú de tu cuenta, completas tu perfil, eliges qué datos publicar y activas «Aparecer en MediRed»'],
             ['q' => '¿Los pacientes pueden agendar conmigo en línea?', 'a' => 'Sí. En tu perfil de MediRed ven tus horarios libres y agendan en línea, y la cita llega directo a tu agenda de CISMed'],
         ],

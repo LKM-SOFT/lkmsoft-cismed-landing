@@ -5,7 +5,7 @@
 ## 1. What and why
 
 Doctors who want to know more leave their data on `contact.php`; the request reaches `info@cismed.mx`
-by email so LKM Soft can call or write back. Nothing is stored on the site.
+by email so Rubik can call or write back. Nothing is stored on the site.
 
 ## 2. Fields
 
